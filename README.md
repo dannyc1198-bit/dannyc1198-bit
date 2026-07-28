@@ -16,6 +16,7 @@
 |---------|-------------|
 | [**command-app**](https://github.com/dannyc1198-bit/command-app) | AI command center for managing multi-agent workflows |
 | [**fraser-valley-trades**](https://github.com/dannyc1198-bit/fraser-valley-trades) | Contractor directory for Fraser Valley BC — [live site](https://bespoke-taffy-d129cb.netlify.app) |
+| [**chakra-crush**](https://github.com/dannyc1198-bit/dannyc1198-bit/tree/master/chakra-crush) | Match-3 puzzle game with the seven chakras as gems — lightning and flame power-ups, cascade combos. Single file, zero dependencies |
 
 ## Stack
 
